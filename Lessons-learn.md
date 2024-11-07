@@ -1,4 +1,4 @@
-1. Begin working on the project right away.
+1. Begin working on the small project right away.
    - Only add tasks to the to-do list if you run into issues or don’t finish part of the project.
 
 2. Lack of knowledge is an opportunity to learn new things or repeat old ones. 
