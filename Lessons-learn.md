@@ -4,5 +4,5 @@
 2. Lack of knowledge is an opportunity to learn new things or repeat old ones. 
 
 3. When facing issues with interpreters or configurations:
-  - Don’t expect to solve the problem perfectly on the first attempt.
-  - Take time to delegate and develop ideas for tackling the problem gradually.
+   - Don’t expect to solve the problem perfectly on the first attempt.
+   - Take time to delegate and develop ideas for tackling the problem gradually.
